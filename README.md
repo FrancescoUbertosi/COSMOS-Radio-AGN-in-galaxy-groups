@@ -2,7 +2,7 @@
 FITS table containing radio AGN fractions as a function of galaxy environment, redshift, stellar mass, and radio luminosity, together with ancillary quantities used in the analysis of the radio AGN - environment connection in the COSMOS Web field presented in Ubertosi et al. (submitted to A&amp;A).
 
 ---
-The table 'AGN_fraction_vs_mass_z_Lr_withSFfracinfo.fits' includes the measurements used to investigate the dependence of the radio AGN fraction on galaxy environment and host-galaxy properties.
+The table 'AGN_fraction_vs_envinronment_mass_z_Lr_SFfrac_COSMOSWeb.fits' includes the measurements used to investigate the dependence of the radio AGN fraction on galaxy environment and host-galaxy properties.
 
 ### Columns
 
