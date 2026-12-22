@@ -2,7 +2,7 @@
 We provide three FITS table containing (1): radio AGN radio luminosity functions divided between sources in the field and in galaxy groups, (2) - (3): radio AGN fractions as a function of galaxy environment, redshift, stellar mass, and radio luminosity, together with ancillary quantities used in the analysis of the radio AGN - environment connection in the COSMOS Web field presented in Ubertosi et al. (accepted for publication in A&amp;A). See https://scixplorer.org/abs/2026arXiv261010719U/abstract 
 
 If you use these data products, please cite:
-Ubertosi et al. (2026), Astronomy & Astrophysics, accepted. 
+Ubertosi et al. (2027), Astronomy & Astrophysics, accepted. 
 
 ---
 The table 'RadioLuminosityFunction_AGN_envinronment_z_Lr_COSMOSWeb.fits' includes the measurements used to investigate the radio luminosity function of radio AGN in the field and in galaxy groups as a function of redshift.
